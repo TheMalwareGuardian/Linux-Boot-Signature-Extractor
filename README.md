@@ -2,6 +2,12 @@
 
 
 
+![Black Hat Europe 2026](https://img.shields.io/badge/Black%20Hat%20Europe%202026-Briefings-black?style=for-the-badge)
+![Antarctic](https://img.shields.io/badge/Antarctic-Companion%20Tool-blue?style=for-the-badge&logo=linux)
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+
+
 <p align="center">
 	<img src="Images/Analysis.png">
 </p>
